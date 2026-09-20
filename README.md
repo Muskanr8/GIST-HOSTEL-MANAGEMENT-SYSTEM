@@ -2,7 +2,9 @@
 
 ## 🚀 Overview
 
-The GIST Hostel Management System is a full-stack web application designed to streamline and automate hostel operations such as student management, room allocation, and administrative tasks. This system improves efficiency by replacing manual processes with a centralized digital solution.
+The GIST Hostel Management System is a full-stack web application designed to streamline and automate hostel operations through a centralized digital platform. It manages students, accommodation, fees, complaints, leave requests, notices, and other administrative activities using role-based access.
+
+The system supports multiple users including **Super Admin, Warden, HOD, Student, and Parent**, providing each role with appropriate access and functionality.
 
 ## 🔗 Live Demo
 
@@ -10,49 +12,86 @@ The GIST Hostel Management System is a full-stack web application designed to st
 
 ## 🛠 Tech Stack
 
-* Frontend: HTML, CSS, JavaScript
-* Backend: (Node.js / Python / Java — update based on your project)
-* Database: (MongoDB / MySQL — update accordingly)
+* Frontend: React, TypeScript, Vite
+* Backend: Node.js, Express.js, TypeScript
+* Database: MongoDB, Mongoose
+* Authentication: JWT, Role-Based Access Control (RBAC)
+* Validation: Zod
+* Payments: Razorpay
+* File Storage: Cloudinary
+* Charts & Analytics: Recharts
 * Deployment: Render
 
 ## ✨ Key Features
 
+* Multi-role authentication and authorization
 * Student registration and management
-* Room allocation and tracking
-* Admin dashboard for managing hostel data
-* CRUD operations for student and room records
-* Secure and structured data handling
-* User-friendly interface
+* Hostel, block, floor, room, and bed management
+* Student accommodation and allocation tracking
+* Accommodation history management
+* Hostel explorer
+* Fee management and payment tracking
+* Online payments using Razorpay
+* Complaint submission and management
+* Complaint analytics
+* Leave request and approval management
+* Notices and alerts
+* Analytics dashboards and reports
+* Parent accounts with multi-child support
+* HOD and department management
+* Maintenance mode
+* Academic year management and reset
+* User and system management
 
 ## 🧠 System Functionality
 
-* Admin can add, update, and delete student records
-* Assign rooms dynamically based on availability
-* Maintain structured hostel data
-* Provide centralized access to all records
+* Super Admin can manage users, hostels, rooms, beds, fees, and system settings
+* Wardens can manage hostel operations, accommodation, complaints, leaves, and notices
+* HODs can manage department-related student information and workflows
+* Students can access accommodation, fees, complaints, leave requests, notices, and other relevant services
+* Parents can view information related to their children through a dedicated parent account
+* Role-based access ensures users can access only the features relevant to their role
+* Analytics provide centralized insights into hostel operations
 
 ## 👩‍💻 My Role
 
-* Designed and developed the full-stack application independently
-* Built backend logic for managing hostel operations
-* Implemented database integration for storing and retrieving data
-* Developed responsive frontend for user interaction
+* Developed the application end-to-end as part of a final-year team project
+* Built frontend interfaces and role-based dashboards
+* Developed backend APIs and business logic
+* Implemented MongoDB database integration using Mongoose
+* Implemented JWT authentication and role-based access control
+* Developed hostel, accommodation, fee, complaint, leave, notice, and analytics modules
+* Integrated Razorpay for online payments
+* Implemented validation and secure data handling
+* Tested, debugged, and refined the application
+* Prepared project documentation and presentations
 * Deployed the application using Render
 
 ## 📂 Project Structure
 
-```
-├── frontend/
-├── backend/
-├── database/
-├── routes/
-├── controllers/
+```text
+├── public/
+│   └── docs/
+├── server/
+│   ├── controllers/
+│   ├── middlewares/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   └── validations/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── services/
+├── server.ts
+├── package.json
+├── vite.config.ts
+└── tsconfig.json
 ```
 
 ## 📸 Screenshots
 
 <img width="1920" height="5057" alt="image" src="https://github.com/user-attachments/assets/80f52b36-946c-42d3-8adb-2300a82293f6" />
-
 
 ## ⚙️ How to Run Locally
 
@@ -61,25 +100,34 @@ The GIST Hostel Management System is a full-stack web application designed to st
    ```bash
    git clone https://github.com/Muskanr8/GIST-Hostel-Management-System.git
    ```
-2. Navigate to project folder
+
+2. Navigate to the project folder
+
+   ```bash
+   cd GIST-Hostel-Management-System
+   ```
+
 3. Install dependencies
 
    ```bash
    npm install
    ```
-4. Run the server
+
+4. Configure the required environment variables
+
+5. Start the application using the configured development script
 
    ```bash
-   npm start
+   npm run dev
    ```
 
 ## 📌 Future Enhancements
 
-* Add authentication and role-based access
-* Implement notifications and alerts
-* Improve UI/UX design
-* Add analytics dashboard
-* Optimize performance
+* Improve UI/UX and accessibility
+* Add advanced reporting and export functionality
+* Expand notification and alert capabilities
+* Add additional hostel management workflows
+* Further optimize application performance and scalability
 
 ## 📬 Contact
 
